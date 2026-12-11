@@ -1,0 +1,9 @@
+@name = "简体中文"
+@base = "en-us"
+
+name = "时间戳"
+description = "在光标处插入本地时间或日期标题。用法：启用后打开任意文档，把光标放到要插入的位置，按 Ctrl+Shift+P 打开命令面板，搜索「插入时间戳」或「插入日期标题」并回车。"
+author = "Serein"
+command.now = "插入时间戳"
+command.heading = "插入日期标题"
+toast.ready = "时间戳已启用：Ctrl+Shift+P 搜索「插入时间戳」"

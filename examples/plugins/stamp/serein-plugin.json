@@ -1,0 +1,12 @@
+{
+  "id": "stamp",
+  "name": "Stamp",
+  "version": "1.0.0",
+  "main": "main.js",
+  "description": "Insert timestamp at caret. Usage: Ctrl+Shift+P → Insert timestamp / Insert date heading.",
+  "author": "Serein",
+  "manifestVersion": 1,
+  "apiVersion": 1,
+  "engines": { "serein": ">=0.8.1" },
+  "permissions": ["document.write"]
+}

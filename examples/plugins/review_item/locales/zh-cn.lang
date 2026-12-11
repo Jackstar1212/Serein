@@ -1,0 +1,3 @@
+@name = "简体中文"
+name = "复核清单"
+command.insert = "插入复核项"

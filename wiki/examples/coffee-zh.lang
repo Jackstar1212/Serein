@@ -1,0 +1,6 @@
+@name = "咖啡笔记中文"
+@base = "zh-cn"
+@type = "locale"
+
+menu.file = "笔记"
+menu.help = "写作帮助"

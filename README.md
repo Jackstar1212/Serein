@@ -1,92 +1,89 @@
-# Serein · 澄雨
+<p align="center">
+  <img src="docs/assets/readme/serein-icon.png" width="96" height="96" alt="澄雨的蓝色羽毛笔图标">
+</p>
 
-> **Write quietly. Think deeply.**
+<h1 align="center">澄雨 Serein</h1>
 
-**Serein**（中文名：**澄雨**）— 法语里「黄昏后的细雨」。不是暴雨，不是阵雨，只是润物细无声。
+<p align="center">澄雨是一款本地 Markdown 编辑器，可以边写边看排版效果。<br>笔记和文章都保存在自己的文件夹里，写完可以导出 PDF。</p>
 
-它描述的不是编辑器，而是你使用它时的心境：空气清冽，无人打扰，可以静静写点东西。
+<p align="center"><strong>1.0.0 · Alpha</strong>　｜　Windows x64 · macOS Universal</p>
 
-编辑器不该成为主角。它应当像黄昏的细雨一样安静存在——你只记得今天写得很顺，而不是「这个软件功能真多」。
+<p align="center">
+  <a href="#功能特色">功能特色</a> ·
+  <a href="#常用功能">常用功能</a> ·
+  <a href="#安装">安装包</a> ·
+  <a href="wiki/Home.md">中文使用手册</a> ·
+  <a href="CHANGELOG.md">更新日志</a> ·
+  <a href="https://github.com/Jackstar1212/Serein/issues">反馈问题</a>
+</p>
 
-![Version](https://img.shields.io/badge/0.8.8·Magic%20Bean-lightgrey)
-![License](https://img.shields.io/badge/License-Proprietary-lightgrey)
-[![Issues](https://img.shields.io/badge/GitHub-Issues-blue)](https://github.com/Jackstar1212/Serein/issues)
+![现代界面的 Welcome.md：左侧是文档大纲，右侧是中文欢迎页和可以照着输入的 Markdown 示例](docs/assets/readme/modern-welcome.png)
 
----
+## 功能特色
 
-## This repository
+### 一份文档，四种视图
 
-This GitHub repository is the **public face for issues and selected documentation**.
+| 视图 | 适合什么时候用 |
+| --- | --- |
+| **实时** | 写正文时直接看到标题、列表和表格的排版，也能就地改字、勾选任务。 |
+| **源码** | 直接编辑 Markdown 原文，检查链接地址、列表缩进或 HTML 标记。 |
+| **分栏** | 左边改源码，右边同步看排版，方便核对一段嵌套列表或一张表格。 |
+| **阅读** | 写完从头通读，把注意力放回文章内容。 |
 
-- Repository: [github.com/Jackstar1212/Serein](https://github.com/Jackstar1212/Serein)
-- Bug reports & ideas: [Issues](https://github.com/Jackstar1212/Serein/issues)
+源码编辑由 CodeMirror 驱动，实时编辑由 ProseMirror 驱动。四种视图共用同一份本地文档。
 
-The Serein application is **proprietary**. Source code is not published here; development continues on a private forge.
+![经典界面分栏编辑《晨间手冲咖啡指南》：左边是带行号的 Markdown 源码，右边是对应的排版](docs/assets/readme/classic-split.png)
 
-Selected design docs may appear under `docs/` for transparency. They describe intent and philosophy — not a buildable tree.
+*经典界面 · 分栏视图。左边是 Markdown 源码，右边可以直接看到器具清单、冲煮步骤和分段注水的勾选框。*
 
-## Positioning
+### 文字配色、高亮与表格
 
-Serein is a **Markdown-first modular document editor**.
+咖啡豆用量用咖啡色标出，水温用淡黄色高亮。文字颜色和高亮底色可以分别自定义，常用配色也能存成色块。
 
-Markdown is the default *serialization* — not the whole identity. At the center sits a unified **Document Model**: WYSIWYG, Source, Split, and Reading are four ways of looking at the same document. Change the glasses; the page remains one.
+![咖啡指南实拍：豆量用咖啡色标出，水温以黄色高亮。点进冲煮参数表后，浮动工具栏显示对齐、底色、边框、列宽和行高控件。](docs/assets/readme/coffee-formatting.png)
 
-The kernel is designed to extend. The product is delivered as an **editor** — restrained, focused, local. Not a vault. Not a workspace. Not a platform. Not AI.
+点进单元格，就能用图中的浮动工具栏调整对齐、底色、边框、列宽和行高。上方浅绿色的表头横跨三列，用来标注整张冲煮参数表的粉水比。Markdown 和 HTML 表格都可以在正文里直接编辑、增删行列。合并 Markdown 表格的单元格时，澄雨会自动转换为 HTML 表格。
 
-> *Kernel scalable. Product still an editor.*  
-> Extensibility is not a license to pre-build sync, markets, or collaboration. Every abstraction still faces the [Manifesto](MANIFESTO.md) test.
+### 外部图片由你决定是否加载
 
-## Philosophy
+打开带网络图片的文档时，澄雨默认拦截外部请求。下图中，指南引用的滤杯示意图来自 `coffee.example`，状态为“尚未授权”。你可以只允许这一次，也可以选定规则范围，保存允许或拒绝的决定。
 
-|          |                                                                 |
-| -------- | --------------------------------------------------------------- |
-| Content first | The document is the stage. UI is optional, dismissible, quiet. |
-| Less is more  | Default: a blank page. Features must earn their place.         |
-| Modular       | Core is the editor; capabilities are plugins. Remove any — it still writes. |
-| Local-first   | No accounts. No telemetry. Your files never leave the machine. |
-| Platform-native | Windows feels like Windows. macOS like macOS. Linux like Linux. |
+![图片权限界面实拍：一项尚未授权的图片请求已选中，可查看来源、选择规则范围，并决定本次或始终允许、拒绝](docs/assets/readme/image-permissions.png)
 
-We do not ship AI. We do not impose knowledge graphs, cloud sync, or welcome screens that delay the first keystroke. What you need, you choose. What you don't, never appears.
+## 常用功能
 
-Full constitution: [MANIFESTO.md](MANIFESTO.md) · Vision: [docs/vision.md](docs/vision.md)
+| 功能 | 在澄雨里可以做什么 |
+| --- | --- |
+| 文档编辑 | 插入标题、引用、链接、表格和任务列表；直接粘贴图片，或插入已有的本地图片。 |
+| 长文写作 | 用大纲跳转章节，用打字机模式让当前行保持在视线附近；重新打开文档时可以回到上次读写的位置。 |
+| 文件与标签 | 在文件树中浏览文件夹，同时打开多篇文档；需要对照两篇文章时，可以把标签拖到独立窗口。 |
+| 查找与替换 | 在当前文档里查找和替换文字，或搜索整个文件夹的正文。记得一句原文，就能找回它所在的文件。 |
+| 草稿与统计 | 暂存还没起文件名的草稿，写作时从状态栏查看字数和文档统计。 |
+| 公式与图表 | 用 LaTeX 写公式，用 Mermaid 画流程图，让公式、图表和说明文字保存在同一份 Markdown 文件里。 |
+| 导出与打印 | 导出 PDF、HTML 或 PNG，也可以直接打印。需要 Word 文档时，可通过 Pandoc 插件导出 DOCX。 |
+| 快捷键与插件 | 用命令面板查找操作，按习惯调整快捷键；Alpha 版支持手动安装 `.sereinpkg` 插件。 |
 
-## Stack (at a glance)
+## 三种外观
 
-| Layer    | Choice                                    |
-| -------- | ----------------------------------------- |
-| Desktop  | Tauri 2 + Rust                            |
-| UI       | React 19 + TypeScript + Vite + Tailwind 4 |
-| Editor   | ProseMirror + markdown-it                 |
+**现代**把当前标签和正文连在一起，**经典**用紧凑的工具栏给文章留出更多空间。下面的**液态玻璃**把常用工具放进浮动按钮组，侧栏随主题着色。界面布局和配色可以分别选择。
 
-Open-source components remain under their own licenses (MIT and others). Attribution lives in the app: **Help → About Serein → License**.
+![液态玻璃界面编辑《晨间手冲咖啡指南》：顶部为浮动工具组，左侧大纲列出指南标题、器具清单和冲煮步骤](docs/assets/readme/glass-editor.png)
 
-## Status
+## 安装
 
-**0.8.8 · Magic Bean** — Public Beta. Phase 1 MVP delivered; Phase 2 underway.
+| 平台 | 1.0.0 · Alpha 安装包 |
+| --- | --- |
+| Windows x64 | `Serein_1.0.0_x64-setup.exe`。需要 Microsoft Edge WebView2 Runtime。 |
+| macOS · Apple 芯片与 Intel | `Serein_1.0.0_universal.dmg` 可拖入“应用程序”；也可以使用 `Serein_1.0.0_universal.pkg` 按向导安装。 |
 
-Typora-style live syntax · four views · GFM & callouts · Mermaid / KaTeX / tables · export · multi-tab shell · themes · local drafts · privacy by default.
+可在 [GitHub Releases](https://github.com/Jackstar1212/Serein/releases) 下载安装包。目前提供 Windows 和 macOS 安装包，Linux 版将在桌面测试完成后提供。
 
-Windows is the primary surface today.
+## 关于澄雨
 
-## System requirements
+Serein 是法语里“黄昏细雨”的意思。**Write quietly. Think deeply.**
 
-- **Windows**: [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) (usually preinstalled on Windows 11; some stripped or older Windows 10 installs need it manually). If missing, Serein shows a native dialog and can open that download page.
+作者：[Jackstar1212](https://github.com/Jackstar1212) 和 [Kroytz](https://github.com/Kroytz)。
 
-## Docs
+澄雨目前采用专有许可。公开仓库用于发布说明、精选文档和问题反馈；第三方组件的许可证与致谢收录在“帮助 → 关于 Serein”中。
 
-|                   |                              |
-| ----------------- | ---------------------------- |
-| [MANIFESTO.md](MANIFESTO.md)     | Constitution              |
-| [docs/vision.md](docs/vision.md) | Product vision            |
-| [ISSUE_TEMPLATE.md](ISSUE_TEMPLATE.md) | How to file issues  |
-
-
-## License
-
-**Proprietary.** All rights reserved. Source is not published in this repository.
-
-Third-party notices: in-app **Help → About Serein → License**.
-
----
-
-*The editor fades away. Your thoughts remain.*
+[项目宣言](MANIFESTO.md) · [设计愿景](docs/vision.md) · [问题反馈说明](ISSUE_TEMPLATE.md)

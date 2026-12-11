@@ -1,0 +1,9 @@
+@name = "English"
+@base = ""
+
+name = "Stamp"
+description = "Insert a local timestamp or date heading at the caret. Usage: enable the plugin, open a document, place the caret, press Ctrl+Shift+P, search “Insert timestamp” or “Insert date heading”, Enter."
+author = "Serein"
+command.now = "Insert timestamp"
+command.heading = "Insert date heading"
+toast.ready = "Stamp enabled: Ctrl+Shift+P → Insert timestamp"

@@ -1,0 +1,10 @@
+{
+  "id": "review_item",
+  "name": "复核清单",
+  "version": "1.0.0",
+  "manifestVersion": 1,
+  "apiVersion": 1,
+  "engines": { "serein": ">=1.0.0" },
+  "main": "main.js",
+  "permissions": ["document.write"]
+}
