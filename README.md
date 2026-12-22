@@ -6,7 +6,7 @@
 
 <p align="center">澄雨是一款本地 Markdown 编辑器，可以边写边看排版效果。<br>笔记和文章都保存在自己的文件夹里，写完可以导出 PDF。</p>
 
-<p align="center"><strong>1.0.0 · Alpha</strong>　｜　Windows x64 · macOS Universal</p>
+<p align="center"><strong>1.0.1 · Alpha</strong>　｜　Windows Universal · macOS Universal · Linux x64 / ARM64</p>
 
 <p align="center">
   <a href="#功能特色">功能特色</a> ·
@@ -74,12 +74,20 @@ CodeMirror 擅长文本与源码编辑，ProseMirror 擅长结构化文档与富
 
 ## 安装
 
-| 平台 | 1.0.0 · Alpha 安装包 |
-| --- | --- |
-| Windows x64 | `Serein_1.0.0_x64-setup.exe`。需要 Microsoft Edge WebView2 Runtime。 |
-| macOS · Apple 芯片与 Intel | `Serein_1.0.0_universal.dmg` 可拖入“应用程序”；也可以使用 `Serein_1.0.0_universal.pkg` 按向导安装。 |
+在 [GitHub Releases](https://github.com/Jackstar1212/Serein/releases/latest) 下载适合自己系统的安装包。Windows 和 macOS 的通用包支持两种架构，Linux 请按处理器架构选择。
 
-可在 [GitHub Releases](https://github.com/Jackstar1212/Serein/releases) 下载安装包。目前提供 Windows 和 macOS 安装包，Linux 版将在桌面测试完成后提供。
+| 平台 | 1.0.1 · Alpha 安装包 |
+| --- | --- |
+| Windows x64 / ARM64 | [通用 EXE](https://github.com/Jackstar1212/Serein/releases/download/v1.0.1/Serein_1.0.1_universal-setup.exe) 自动选择架构。需要 Microsoft Edge WebView2 Runtime。 |
+| macOS 14 及以上 · Apple 芯片与 Intel | 打开 [DMG](https://github.com/Jackstar1212/Serein/releases/download/v1.0.1/Serein_1.0.1_universal.dmg) 后将澄雨拖入“应用程序”，或使用 [PKG](https://github.com/Jackstar1212/Serein/releases/download/v1.0.1/Serein_1.0.1_universal.pkg) 按向导安装。 |
+| Linux x64 | [DEB 安装包](https://github.com/Jackstar1212/Serein/releases/download/v1.0.1/Serein_1.0.1_amd64.deb) · [AppImage 便携版](https://github.com/Jackstar1212/Serein/releases/download/v1.0.1/Serein_1.0.1_amd64.AppImage) |
+| Linux ARM64 | [DEB 安装包](https://github.com/Jackstar1212/Serein/releases/download/v1.0.1/Serein_1.0.1_arm64.deb) · [AppImage 便携版](https://github.com/Jackstar1212/Serein/releases/download/v1.0.1/Serein_1.0.1_aarch64.AppImage) |
+
+Linux 版以 Ubuntu 22.04 为构建基线。使用 AppImage 前，请在文件属性里允许作为程序执行。ARM64 实机验证仍在进行，欢迎反馈设备型号和系统版本。
+
+Windows 安装包暂未签名，macOS 版尚未通过 Apple 公证，系统可能提示无法验证发布者。可用发布页中的 `SHA256SUMS.txt` 核对文件。
+
+从 1.0.0 升级请手动下载安装包。从 1.0.1 起，可在“帮助”菜单里检查更新，也可在偏好设置中开启每日自动检查。
 
 ## 关于澄雨
 
